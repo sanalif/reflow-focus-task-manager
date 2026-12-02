@@ -16,3 +16,8 @@ local.properties
 
 # Mengabaikan file sensitif
 app/google-services.json
+
+# Generated files and local settings
+/.gradle/
+/build/
+/app/build/
